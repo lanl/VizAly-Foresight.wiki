@@ -1,3 +1,3 @@
 Welcome to the VizAly-CBench wiki!
 
-On this wiki, we will give some examples of some compression results.
+This wiki will contain some compression results, scripts to use CBench on different platforms, ... .
